@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:3000/api/spots/6b0c0fbc18eda667af8efb9f
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "description": "Intento de modificación realizado por Marcos"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_02n0}}"
+order: 6000

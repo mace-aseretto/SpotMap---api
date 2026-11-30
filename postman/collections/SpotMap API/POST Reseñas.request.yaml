@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/api/spots/6b0d1f62657e28c69d1aac55/reviews
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "rating": 5,
+      "comment": "Uno de los mejores skateparks de la zona."
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token_user}}"
+order: 8000

@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/api/spots/6b0d1f62657e28c69d1aac55/reviews/
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "rating": 4,
+      "comment": "Muy buen skatepark, aunque algunas zonas podrían mejorar."
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_16d5}}"
+order: 10000

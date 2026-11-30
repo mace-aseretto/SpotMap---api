@@ -1,0 +1,23 @@
+$kind: collection
+variables:
+  - key: json_web_token_0qtr
+    secret: true
+    disabled: false
+  - key: json_web_token_0j5h
+    secret: true
+    disabled: false
+  - key: json_web_token_02n0
+    secret: true
+    disabled: false
+  - key: Review_id
+    value: ""
+    disabled: false
+  - key: token_admin
+    secret: true
+    disabled: false
+  - key: token_user
+    secret: true
+    disabled: false
+  - key: json_web_token_16d5
+    secret: true
+    disabled: false
