@@ -10,7 +10,7 @@ import {
 } from "../repositories/spot.repository.js";
 
 // Campos que se pueden modificar
-const EDITABLE_FIELDS = ["name", "description", "location", "category"];
+const EDITABLE_FIELDS = ["name", "description", "location", "category", "image"];
 
 // Obtener todos los spots
 const getAll = async (req, res) => {
@@ -32,13 +32,14 @@ const getById = async (req, res) => {
 
 // Crear un nuevo spot
 const create = async (req, res) => {
-  const { name, description, location, category } = req.body ?? {};
+  const { name, description, location, category, image } = req.body ?? {};
 
   const spot = await createSpot({
     name,
     description,
     location,
     category,
+    image,
     createdBy: req.user._id
   });
 

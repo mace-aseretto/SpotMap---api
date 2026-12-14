@@ -34,7 +34,15 @@ const spotSchema = new mongoose.Schema(
             type: mongoose.Schema.Types.ObjectId,
             ref: "User",
             required: true
-        }
+        },
+
+        image: {
+    type: String,
+    trim: true,
+    default: ""
+},
+
+
     },
     {
         timestamps: true
